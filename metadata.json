@@ -1,0 +1,6 @@
+{
+  "name": "H.G. Travel & Tours Panamá",
+  "description": "Transporte privado VIP, traslados ejecutivos desde Tocumen y hoteles, puertos de cruceros y tours privados exclusivos en Panamá. Flota GAC GS8 2026 4WD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
